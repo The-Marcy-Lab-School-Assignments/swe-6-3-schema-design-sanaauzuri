@@ -16,14 +16,17 @@
 -- ============================================================
 -- Step 1: Connect to your database
 -- ============================================================
-
+\c event_db
 
 
 -- ============================================================
 -- Step 2: Drop tables in reverse dependency order
 -- (most dependent first, so foreign key constraints aren't violated)
 -- ============================================================
-
+DROP TABLE IF EXISTS tickets;
+DROP TABLE IF EXISTS events;
+DROP TABLE IF EXISTS attendees;
+DROP TABLE IF EXISTS venues;
 
 
 -- ============================================================
