@@ -1,7 +1,7 @@
 -- schema.sql
 -- Schema Design Assignment
 --
--- Scenario chosen: [Replace this with the letter and name of your scenario]
+-- Scenario chosen: D. Event Ticketing
 --
 -- Instructions:
 --   1. Write \c to connect to your database.
